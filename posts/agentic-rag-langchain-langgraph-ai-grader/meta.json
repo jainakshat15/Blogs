@@ -1,0 +1,10 @@
+{
+  "id": "agentic-rag-langchain-langgraph-ai-grader",
+  "title": "Agentic RAG with LangChain & LangGraph: Build an AI That Grades Handwritten Exams",
+  "slug": "agentic-rag-langchain-langgraph-ai-grader",
+  "date": "2026-12-02",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langchain", "langgraph", "courses"],
+  "coverImage": "https://raw.githubusercontent.com/jainakshat15/agentic-rag-gradewise/main/assets/hero.png",
+  "excerpt": "Go beyond RAG chatbots: how to build GradeWise, an agentic RAG app with LangChain and LangGraph that reads handwritten exams, grades with cited evidence, keeps a teacher in the loop and is evaluated against human marks."
+}
