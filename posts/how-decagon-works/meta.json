@@ -1,0 +1,10 @@
+{
+  "id": "how-decagon-works",
+  "title": "How Decagon Works: Inside the Agent Operating Procedures Architecture for Customer Service",
+  "slug": "how-decagon-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/16-cover.jpg",
+  "excerpt": "Decagon runs support agents from Agent Operating Procedures: plain-language steps written by CX teams, with refunds and identity checks enforced in code. Here is how the per-message routing, RAG fallback and review loop fit together."
+}
