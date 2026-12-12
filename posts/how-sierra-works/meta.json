@@ -1,0 +1,10 @@
+{
+  "id": "how-sierra-works",
+  "title": "How Sierra Works: Inside the Supervisor Agent Architecture for Customer Service",
+  "slug": "how-sierra-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/14-cover.jpg",
+  "excerpt": "Sierra's Agent OS runs one primary customer-service agent ringed by small supervisor agents that screen input, audit every reply and turn defects into tests. Here is how the supervisor pattern works, based on Sierra's own engineering posts."
+}
