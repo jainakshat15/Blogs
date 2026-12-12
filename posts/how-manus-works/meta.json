@@ -1,0 +1,10 @@
+{
+  "id": "how-manus-works",
+  "title": "How Manus Works: Inside the Cache-First Context Engineering of a General-Purpose Agent",
+  "slug": "how-manus-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "startups"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/27-cover.jpg",
+  "excerpt": "Manus runs one agent loop in a cloud VM and engineers its context around the KV-cache: a stable prefix, masked tools, files as memory and a todo.md it keeps rewriting. Here is the architecture, a task trace and a small Agents SDK version."
+}
