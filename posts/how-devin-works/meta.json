@@ -1,0 +1,10 @@
+{
+  "id": "how-devin-works",
+  "title": "How Devin Works: Inside Cognition's Cloud Coding Agent With Parallel Readers and One Writer",
+  "slug": "how-devin-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "cloud"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/05-cover.jpg",
+  "excerpt": "Devin runs each ticket in its own cloud VM, lets fast retrieval agents read in parallel, keeps one agent writing, and has a clean-context reviewer check the diff before a PR. We walk through its 15 components and show a minimal version in Python."
+}
