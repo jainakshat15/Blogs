@@ -1,0 +1,10 @@
+{
+  "id": "how-gemini-computer-use-works",
+  "title": "How Gemini Computer Use Works: Inside Google's Screenshot-to-Action Browser Agent",
+  "slug": "how-gemini-computer-use-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/26-cover.jpg",
+  "excerpt": "Gemini Computer Use looks at a screenshot and proposes one UI action, while a safety service outside the model labels each step allowed, confirm or blocked. Here is the architecture, a step-by-step trace and a small LangGraph version."
+}
