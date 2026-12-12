@@ -1,0 +1,10 @@
+{
+  "id": "how-klarna-works",
+  "title": "How Klarna's AI Assistant Works: A Single Service Agent, Account Actions and a Human Always Reachable",
+  "slug": "how-klarna-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/17-cover.jpg",
+  "excerpt": "Klarna's OpenAI-powered assistant handled two-thirds of its service chats in its first month, then the CEO said cost had weighed too much. What Klarna published, what we infer about the architecture, and what to measure in your own build."
+}
