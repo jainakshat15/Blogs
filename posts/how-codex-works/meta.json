@@ -1,0 +1,10 @@
+{
+  "id": "how-codex-works",
+  "title": "How Codex Works: Inside OpenAI's Stateless, Cache-Friendly Coding Agent Loop",
+  "slug": "how-codex-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/02-cover.jpg",
+  "excerpt": "OpenAI's Codex runs one stateless loop over an append-only transcript, so every request is a prompt-cache hit, and fences the shell with an OS sandbox. We walk through its 17 components, trace one fix and show a minimal version in Python."
+}
