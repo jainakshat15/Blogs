@@ -1,0 +1,10 @@
+{
+  "id": "how-perplexity-works",
+  "title": "How Perplexity Works: Inside the Answer Engine and Deep Research Architecture",
+  "slug": "how-perplexity-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/11-cover.jpg",
+  "excerpt": "Perplexity searches its own web index, ranks small spans through a multi-stage cascade and writes answers with numbered citations. Deep Research adds a loop on top. Here is how the stack fits together, based on Perplexity's own engineering posts."
+}
