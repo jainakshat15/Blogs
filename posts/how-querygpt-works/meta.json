@@ -1,0 +1,10 @@
+{
+  "id": "how-querygpt-works",
+  "title": "How Uber QueryGPT Works: Inside the Narrow-Step Text-to-SQL Architecture",
+  "slug": "how-querygpt-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/18-cover.jpg",
+  "excerpt": "Uber's QueryGPT turns plain English into SQL with a chain of narrow LLM steps: pick a domain, confirm tables, prune columns, then write. How each step works, how Uber evaluates it, and how to build a version in LangGraph."
+}
