@@ -1,0 +1,10 @@
+{
+  "id": "how-doordash-dasher-support-works",
+  "title": "How DoorDash Dasher Support Works: RAG Over Solved Cases and a Two-Tier Guardrail",
+  "slug": "how-doordash-dasher-support-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/22-cover.jpg",
+  "excerpt": "Inside DoorDash's reported Dasher support chatbot: RAG over past solved cases, a cheap similarity check on every reply, an LLM check only on flagged drafts, and a human fallback. Diagrams, a trace, LangGraph code and interview questions."
+}
