@@ -1,0 +1,10 @@
+{
+  "id": "how-gemini-deep-research-works",
+  "title": "How Gemini Deep Research Works: Inside Google's Plan-First Research Agent Architecture",
+  "slug": "how-gemini-deep-research-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/09-cover.jpg",
+  "excerpt": "Gemini Deep Research shows you an editable plan before it spends compute, then an async task manager runs sub-tasks in parallel with shared state. Here is how Google's plan-first research agent is built, and a LangGraph sketch of the pattern."
+}
