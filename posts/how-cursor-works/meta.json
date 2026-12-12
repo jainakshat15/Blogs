@@ -1,0 +1,10 @@
+{
+  "id": "how-cursor-works",
+  "title": "How Cursor (Now Grok Build) Works: Inside the Editor Agent Trained in Its Own Harness",
+  "slug": "how-cursor-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/04-cover.jpg",
+  "excerpt": "Cursor (now Grok Build) trains its agent model and its code-search embeddings inside the same tools the agent uses. We walk through its 17 components, trace one edit, and show how to log retrieval traces with the OpenAI Agents SDK."
+}
