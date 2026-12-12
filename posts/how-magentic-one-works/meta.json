@@ -1,0 +1,10 @@
+{
+  "id": "how-magentic-one-works",
+  "title": "How Magentic-One Works: Inside Microsoft's Ledger-Driven Multi-Agent Orchestrator",
+  "slug": "how-magentic-one-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/28-cover.jpg",
+  "excerpt": "Magentic-One is Microsoft Research's open-source team of five agents. Its Orchestrator keeps a Task Ledger and a Progress Ledger and re-plans when a stall counter trips. Here is the architecture, a task trace and a small AutoGen version."
+}
