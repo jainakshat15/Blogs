@@ -1,0 +1,10 @@
+{
+  "id": "how-chatgpt-deep-research-works",
+  "title": "How ChatGPT Deep Research Works: Inside OpenAI's Single-Model Research Agent Architecture",
+  "slug": "how-chatgpt-deep-research-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/08-cover.jpg",
+  "excerpt": "ChatGPT Deep Research skips the multi-agent graph: OpenAI trained one reasoning model to search, read, analyse and decide when to stop. Here is how it is built, how it fails, and how to sketch the pattern with the Agents SDK."
+}
