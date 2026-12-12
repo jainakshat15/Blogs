@@ -1,0 +1,10 @@
+{
+  "id": "how-m365-copilot-researcher-works",
+  "title": "How Microsoft 365 Copilot Researcher Works: Inside an Enterprise Research Agent with a Stopping Rule and a Critic",
+  "slug": "how-m365-copilot-researcher-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/10-cover.jpg",
+  "excerpt": "Microsoft 365 Copilot Researcher loops Reason, Retrieve, Review over work data you can see, stops when new insight drops off, then a second model critiques the draft. Here is how it is built and how to sketch it with the Agents SDK."
+}
