@@ -1,0 +1,10 @@
+{
+  "id": "how-autocover-works",
+  "title": "How Uber AutoCover Works: Inside the Multi-Agent Unit Test Generator and Its Validator Gate",
+  "slug": "how-autocover-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/19-cover.jpg",
+  "excerpt": "Uber's AutoCover writes unit tests with specialised LangGraph agents, and its Validator keeps only tests that pass rules, mutation checks and lint. How the coordinator, executor, validator and fixers fit together, from Uber's ICSE 2026 paper."
+}
