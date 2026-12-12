@@ -1,0 +1,10 @@
+{
+  "id": "how-airbnb-test-migration-works",
+  "title": "How Airbnb's LLM Test Migration Works: A State Machine, Hard Validators and Patient Retries",
+  "slug": "how-airbnb-test-migration-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/23-cover.jpg",
+  "excerpt": "How Airbnb moved about 3.5K React test files from Enzyme to React Testing Library in six weeks: a per-file state machine, Jest, ESLint and tsc as judges, and retries fed with errors. Diagrams, a trace, LangGraph code and interview questions."
+}
