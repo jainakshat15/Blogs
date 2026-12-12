@@ -1,0 +1,10 @@
+{
+  "id": "how-glean-works",
+  "title": "How Glean Works: Inside the Permission-Aware Enterprise Agent Architecture",
+  "slug": "how-glean-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/12-cover.jpg",
+  "excerpt": "Glean Agents answer and act across a company's apps under one hard rule: the agent may only see what the asking person can open. Here is how its router, planner, sub-agents and knowledge graph fit together, based on Glean's own posts."
+}
