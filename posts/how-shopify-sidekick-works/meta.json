@@ -1,0 +1,10 @@
+{
+  "id": "how-shopify-sidekick-works",
+  "title": "How Shopify Sidekick Works: One Agent Loop, Just-in-Time Instructions and Calibrated Judges",
+  "slug": "how-shopify-sidekick-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/21-cover.jpg",
+  "excerpt": "Inside Shopify Sidekick: one agent loop with about 20 tools, instructions that arrive inside tool results, and LLM judges calibrated against human experts. Diagrams, a step-by-step trace, starter code and interview questions."
+}
