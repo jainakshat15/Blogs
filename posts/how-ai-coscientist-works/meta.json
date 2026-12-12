@@ -1,0 +1,10 @@
+{
+  "id": "how-ai-coscientist-works",
+  "title": "How Google's AI Co-Scientist Works: Inside the Generate, Debate, Evolve Multi-Agent System",
+  "slug": "how-ai-coscientist-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/30-cover.jpg",
+  "excerpt": "Google's AI co-scientist has a Supervisor schedule six agents that generate hypotheses, review them, rank them in an Elo tournament of pairwise debates and evolve the winners. Here is the architecture, a trace and a small LangGraph version."
+}
