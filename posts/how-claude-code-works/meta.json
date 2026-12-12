@@ -1,0 +1,10 @@
+{
+  "id": "how-claude-code-works",
+  "title": "How Claude Code Works: Inside Anthropic's Single-Loop Coding Agent Architecture",
+  "slug": "how-claude-code-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/01-cover.jpg",
+  "excerpt": "Claude Code is one tool-using loop inside a careful harness of context loading, read-only subagents, permission gates and checkpoints. We walk through its 17 components, trace one bug fix and show a minimal version in Python."
+}
