@@ -1,0 +1,10 @@
+{
+  "id": "how-kiro-works",
+  "title": "How Kiro Works: Inside AWS's Spec-Driven Coding Agent Architecture",
+  "slug": "how-kiro-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/06-cover.jpg",
+  "excerpt": "Kiro turns a prompt into requirements, a design and a task list that you approve before any code is written. Here is how AWS's spec-driven coding agent is built, with a diagram, a step-by-step trace and a LangGraph sketch."
+}
