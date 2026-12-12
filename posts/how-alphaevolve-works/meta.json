@@ -1,0 +1,10 @@
+{
+  "id": "how-alphaevolve-works",
+  "title": "How AlphaEvolve Works: Inside Google DeepMind's Evolutionary Coding Agent",
+  "slug": "how-alphaevolve-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "cloud"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/29-cover.jpg",
+  "excerpt": "AlphaEvolve has Gemini propose code diffs, automated evaluators score every child, and a program database pick the next parents. Here is the architecture, a bin-packing trace and a small Agents SDK version of the generate-evaluate loop."
+}
