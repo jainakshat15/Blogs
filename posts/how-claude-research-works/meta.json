@@ -1,0 +1,10 @@
+{
+  "id": "how-claude-research-works",
+  "title": "How Claude Research Works: Inside Anthropic's Multi-Agent Research Architecture",
+  "slug": "how-claude-research-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/07-cover.jpg",
+  "excerpt": "Claude Research uses a lead agent that plans, briefs parallel subagents and hands the draft to a citation agent. Here is how Anthropic's multi-agent research system is built, what it costs in tokens, and how to sketch it yourself."
+}
