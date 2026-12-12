@@ -1,0 +1,10 @@
+{
+  "id": "how-agentforce-works",
+  "title": "How Agentforce Works: Inside Salesforce's Hybrid Reasoning and the Atlas State Machine",
+  "slug": "how-agentforce-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/15-cover.jpg",
+  "excerpt": "Salesforce Agentforce compiles Agent Script into a graph that the Atlas Reasoning Engine runs as a state machine. Code owns the flow and opens action gates; the LLM is called only where judgment is needed. Here is how it works, from Salesforce's own docs."
+}
