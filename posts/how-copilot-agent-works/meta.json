@@ -1,0 +1,10 @@
+{
+  "id": "how-copilot-agent-works",
+  "title": "How GitHub Copilot Coding Agent Works: Inside the Issue-to-Pull-Request Agent Architecture",
+  "slug": "how-copilot-agent-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/03-cover.jpg",
+  "excerpt": "GitHub's Copilot coding agent (now Copilot cloud agent) takes an issue, works alone in a throwaway Actions runner behind a firewall, and opens a draft PR. We walk through its 17 components, trace one issue to merge and sketch it in LangGraph."
+}
