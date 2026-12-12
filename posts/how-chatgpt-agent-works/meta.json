@@ -1,0 +1,10 @@
+{
+  "id": "how-chatgpt-agent-works",
+  "title": "How ChatGPT Agent Works: The Computer-Using Agent Loop, a Virtual Computer and Human Gates",
+  "slug": "how-chatgpt-agent-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/24-cover.jpg",
+  "excerpt": "Inside ChatGPT agent (formerly Operator): one model, a text browser and a pixel browser on its own virtual computer, and confirmations, watch mode and takeover outside the model. Diagrams, a trace, Agents SDK code and interview questions."
+}
