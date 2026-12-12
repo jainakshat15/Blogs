@@ -1,0 +1,10 @@
+{
+  "id": "30-agentic-architectures-deep-dive-pack",
+  "title": "30 Agentic Architectures: How Production AI Agents Are Actually Built (Free Deep-Dive Pack)",
+  "slug": "30-agentic-architectures-deep-dive-pack",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/wingman-30-architectures-01-hero.jpg",
+  "excerpt": "We read the engineering writing behind 30 production AI agents, from Claude Code and Codex to Fin, Uber QueryGPT and AlphaEvolve, and drew every architecture. What they have in common, and a free 30-PDF pack with diagrams, starter code and 657 interview questions."
+}
