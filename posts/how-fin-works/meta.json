@@ -1,0 +1,10 @@
+{
+  "id": "how-fin-works",
+  "title": "How Fin Works: Inside the Five-Stage Customer Service Agent Architecture",
+  "slug": "how-fin-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/13-cover.jpg",
+  "excerpt": "Fin (formerly Intercom) runs every support message through five fixed stages: refine, retrieve, rerank, generate and validate, with its own models at each step and money rules kept in code. Here is how the pipeline works, from Fin's own pages."
+}
