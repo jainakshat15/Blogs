@@ -1,0 +1,10 @@
+{
+  "id": "how-claude-computer-use-works",
+  "title": "How Claude Computer Use Works: Claude Proposes, Your Harness Executes",
+  "slug": "how-claude-computer-use-works",
+  "date": "2026-12-12",
+  "category": "Technology",
+  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/25-cover.jpg",
+  "excerpt": "Inside Claude computer use and Claude in Chrome: Claude only proposes actions, while a harness checks, executes and probes them, with layered defences against prompt injection. Diagrams, a trace, LangGraph code and interview questions."
+}
