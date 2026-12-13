@@ -4,7 +4,36 @@
   "slug": "how-decagon-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "rag"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/16-cover.jpg",
-  "excerpt": "Decagon runs support agents from Agent Operating Procedures: plain-language steps written by CX teams, with refunds and identity checks enforced in code. Here is how the per-message routing, RAG fallback and review loop fit together."
+  "excerpt": "Decagon runs support agents from Agent Operating Procedures: plain-language steps written by CX teams, with refunds and identity checks enforced in code. Here is how the per-message routing, RAG fallback and review loop fit together.",
+  "links": [
+    {
+      "title": "Free Decagon deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Decagon: Agent architecture",
+      "url": "https://decagon.ai/modules/agent-architecture"
+    },
+    {
+      "title": "Decagon: AOPs module",
+      "url": "https://decagon.ai/modules/aops"
+    },
+    {
+      "title": "Decagon: Why we built AOPs (8 April 2025)",
+      "url": "https://decagon.ai/blog/why-we-built-aop"
+    },
+    {
+      "title": "Decagon: From SOPs to Agent Operating Procedures (26 November 2025)",
+      "url": "https://decagon.ai/blog/from-sops-to-agent-operating-procedures"
+    }
+  ]
 }

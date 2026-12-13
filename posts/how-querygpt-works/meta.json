@@ -4,7 +4,37 @@
   "slug": "how-querygpt-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langgraph"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "rag",
+    "langgraph"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/18-cover.jpg",
-  "excerpt": "Uber's QueryGPT turns plain English into SQL with a chain of narrow LLM steps: pick a domain, confirm tables, prune columns, then write. How each step works, how Uber evaluates it, and how to build a version in LangGraph."
+  "excerpt": "Uber's QueryGPT turns plain English into SQL with a chain of narrow LLM steps: pick a domain, confirm tables, prune columns, then write. How each step works, how Uber evaluates it, and how to build a version in LangGraph.",
+  "links": [
+    {
+      "title": "Free QueryGPT deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Uber Engineering: QueryGPT, natural language to SQL using generative AI (19 September 2024)",
+      "url": "https://www.uber.com/blog/query-gpt/"
+    },
+    {
+      "title": "LangGraph docs: Interrupts (human-in-the-loop)",
+      "url": "https://docs.langchain.com/oss/python/langgraph/interrupts"
+    },
+    {
+      "title": "LangGraph docs: Graph API",
+      "url": "https://docs.langchain.com/oss/python/langgraph/graph-api"
+    },
+    {
+      "title": "SQLite docs: EXPLAIN",
+      "url": "https://www.sqlite.org/lang_explain.html"
+    }
+  ]
 }

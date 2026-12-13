@@ -4,7 +4,36 @@
   "slug": "how-autocover-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "langgraph"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/19-cover.jpg",
-  "excerpt": "Uber's AutoCover writes unit tests with specialised LangGraph agents, and its Validator keeps only tests that pass rules, mutation checks and lint. How the coordinator, executor, validator and fixers fit together, from Uber's ICSE 2026 paper."
+  "excerpt": "Uber's AutoCover writes unit tests with specialised LangGraph agents, and its Validator keeps only tests that pass rules, mutation checks and lint. How the coordinator, executor, validator and fixers fit together, from Uber's ICSE 2026 paper.",
+  "links": [
+    {
+      "title": "Free AutoCover deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Rastenis, Chou, Roy Choudhary, Just: Automated Software Test Generation at Industry Scale Using a Multi-Agent Architecture (ICSE-SEIP 2026)",
+      "url": "https://homes.cs.washington.edu/~rjust/publ/auto_cover_icse_2026.pdf"
+    },
+    {
+      "title": "ICSE 2026 programme page for the paper",
+      "url": "https://conf.researchr.org/details/icse-2026/icse-2026-software-engineering-in-practice/58/Automated-Software-Test-Generation-at-Industry-Scale-Using-a-Multi-Agent-Architecture"
+    },
+    {
+      "title": "LangGraph docs: Send and map-reduce",
+      "url": "https://docs.langchain.com/oss/python/langgraph/use-graph-api"
+    },
+    {
+      "title": "LangGraph docs: Graph API",
+      "url": "https://docs.langchain.com/oss/python/langgraph/graph-api"
+    }
+  ]
 }

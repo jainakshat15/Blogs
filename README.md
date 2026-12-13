@@ -40,6 +40,19 @@ Each post must include:
 - coverImage
 - excerpt
 
+Optional:
+
+- links: important links shown in a card beside the article. A list of
+  `{ "title": "...", "url": "https://...", "description": "optional" }`.
+  Use 2 to 5 of the most useful links (official sources, docs, the related
+  product or repo). Leave it out if the post has none.
+
+Writing blog.md:
+
+- The page already shows the title and the cover image above the article,
+  so a leading `# Title` line and the cover image right after it are hidden
+  automatically. Don't rely on them being visible.
+
 ## Categories And Tags
 
 Before creating a new post:

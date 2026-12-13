@@ -4,7 +4,36 @@
   "slug": "how-airbnb-test-migration-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "langgraph"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/23-cover.jpg",
-  "excerpt": "How Airbnb moved about 3.5K React test files from Enzyme to React Testing Library in six weeks: a per-file state machine, Jest, ESLint and tsc as judges, and retries fed with errors. Diagrams, a trace, LangGraph code and interview questions."
+  "excerpt": "How Airbnb moved about 3.5K React test files from Enzyme to React Testing Library in six weeks: a per-file state machine, Jest, ESLint and tsc as judges, and retries fed with errors. Diagrams, a trace, LangGraph code and interview questions.",
+  "links": [
+    {
+      "title": "Free Airbnb test migration deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Airbnb Tech Blog: Accelerating large-scale test migration with LLMs (April 2025)",
+      "url": "https://airbnb.tech/?p=366"
+    },
+    {
+      "title": "Airbnb Engineering on Medium: the same post",
+      "url": "https://medium.com/airbnb-engineering/accelerating-large-scale-test-migration-with-llms-9565c208023b"
+    },
+    {
+      "title": "Jest docs",
+      "url": "https://jestjs.io/docs/getting-started"
+    },
+    {
+      "title": "React Testing Library docs",
+      "url": "https://testing-library.com/docs/react-testing-library/intro/"
+    }
+  ]
 }

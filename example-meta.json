@@ -10,5 +10,16 @@
     "software-engineering"
   ],
   "coverImage": "https://example.com/image.webp",
-  "excerpt": "Short summary of the article."
+  "excerpt": "Short summary of the article.",
+  "links": [
+    {
+      "title": "Official announcement",
+      "url": "https://example.com/announcement",
+      "description": "Optional one-line note."
+    },
+    {
+      "title": "Documentation",
+      "url": "https://example.com/docs"
+    }
+  ]
 }

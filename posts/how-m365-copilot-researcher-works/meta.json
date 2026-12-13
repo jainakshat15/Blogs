@@ -4,7 +4,36 @@
   "slug": "how-m365-copilot-researcher-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "rag"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/10-cover.jpg",
-  "excerpt": "Microsoft 365 Copilot Researcher loops Reason, Retrieve, Review over work data you can see, stops when new insight drops off, then a second model critiques the draft. Here is how it is built and how to sketch it with the Agents SDK."
+  "excerpt": "Microsoft 365 Copilot Researcher loops Reason, Retrieve, Review over work data you can see, stops when new insight drops off, then a second model critiques the draft. Here is how it is built and how to sketch it with the Agents SDK.",
+  "links": [
+    {
+      "title": "Free Copilot Researcher deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Microsoft: Researcher agent in Microsoft 365 Copilot (25 March 2025)",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft365copilotblog/researcher-agent-in-microsoft-365-copilot/4397186"
+    },
+    {
+      "title": "Microsoft: Introducing multi-model intelligence in Researcher (30 March 2026)",
+      "url": "https://techcommunity.microsoft.com/blog/Microsoft365CopilotBlog/introducing-multi-model-intelligence-in-researcher/4506011"
+    },
+    {
+      "title": "Microsoft 365 blog: Introducing Researcher and Analyst (25 March 2025)",
+      "url": "https://microsoft.com/en-us/microsoft-365/blog/2025/03/25/introducing-researcher-and-analyst-in-microsoft-365-copilot"
+    },
+    {
+      "title": "Microsoft: Researcher and Analyst are now generally available (2 June 2025)",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2025/06/02/researcher-and-analyst-are-now-generally-available-in-microsoft-365-copilot/"
+    }
+  ]
 }

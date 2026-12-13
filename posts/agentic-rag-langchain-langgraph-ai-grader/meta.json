@@ -4,7 +4,39 @@
   "slug": "agentic-rag-langchain-langgraph-ai-grader",
   "date": "2026-12-02",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langchain", "langgraph", "courses"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "rag",
+    "langchain",
+    "langgraph",
+    "courses"
+  ],
   "coverImage": "https://raw.githubusercontent.com/jainakshat15/agentic-rag-gradewise/main/assets/hero.png",
-  "excerpt": "Go beyond RAG chatbots: how to build GradeWise, an agentic RAG app with LangChain and LangGraph that reads handwritten exams, grades with cited evidence, keeps a teacher in the loop and is evaluated against human marks."
+  "excerpt": "Go beyond RAG chatbots: how to build GradeWise, an agentic RAG app with LangChain and LangGraph that reads handwritten exams, grades with cited evidence, keeps a teacher in the loop and is evaluated against human marks.",
+  "links": [
+    {
+      "title": "Course repo: agentic-rag-gradewise",
+      "url": "https://github.com/jainakshat15/agentic-rag-gradewise",
+      "description": "The full learner repo on GitHub."
+    },
+    {
+      "title": "LangChain documentation",
+      "url": "https://python.langchain.com"
+    },
+    {
+      "title": "LangGraph documentation",
+      "url": "https://langchain-ai.github.io/langgraph/"
+    },
+    {
+      "title": "LangSmith",
+      "url": "https://smith.langchain.com"
+    },
+    {
+      "title": "Chroma",
+      "url": "https://www.trychroma.com"
+    }
+  ]
 }

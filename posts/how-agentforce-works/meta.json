@@ -4,7 +4,36 @@
   "slug": "how-agentforce-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "langgraph"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/15-cover.jpg",
-  "excerpt": "Salesforce Agentforce compiles Agent Script into a graph that the Atlas Reasoning Engine runs as a state machine. Code owns the flow and opens action gates; the LLM is called only where judgment is needed. Here is how it works, from Salesforce's own docs."
+  "excerpt": "Salesforce Agentforce compiles Agent Script into a graph that the Atlas Reasoning Engine runs as a state machine. Code owns the flow and opens action gates; the LLM is called only where judgment is needed. Here is how it works, from Salesforce's own docs.",
+  "links": [
+    {
+      "title": "Free Agentforce deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Salesforce Architects: Hybrid reasoning with Agentforce Builder and Agent Script",
+      "url": "https://architect.salesforce.com/docs/architect/fundamentals/guide/hybrid-reasoning-agentforce-builder-agent-script"
+    },
+    {
+      "title": "Salesforce: The Atlas Reasoning Engine",
+      "url": "https://www.salesforce.com/agentforce/what-is-a-reasoning-engine/atlas/"
+    },
+    {
+      "title": "Trailhead: Discover the Atlas Reasoning Engine",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/reasoning-in-artificial-intelligence/discover-the-atlas-reasoning-engine"
+    },
+    {
+      "title": "Trailhead: Agent Script Basics",
+      "url": "https://trailhead.salesforce.com/content/learn/modules/agent-script-basics"
+    }
+  ]
 }

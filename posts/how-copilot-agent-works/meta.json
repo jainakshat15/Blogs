@@ -4,7 +4,36 @@
   "slug": "how-copilot-agent-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "langgraph"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/03-cover.jpg",
-  "excerpt": "GitHub's Copilot coding agent (now Copilot cloud agent) takes an issue, works alone in a throwaway Actions runner behind a firewall, and opens a draft PR. We walk through its 17 components, trace one issue to merge and sketch it in LangGraph."
+  "excerpt": "GitHub's Copilot coding agent (now Copilot cloud agent) takes an issue, works alone in a throwaway Actions runner behind a firewall, and opens a draft PR. We walk through its 17 components, trace one issue to merge and sketch it in LangGraph.",
+  "links": [
+    {
+      "title": "Free Copilot coding agent deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "GitHub blog: Meet the new coding agent (19 May 2025)",
+      "url": "https://github.blog/news-insights/product-news/github-copilot-meet-the-new-coding-agent/"
+    },
+    {
+      "title": "GitHub changelog: Copilot coding agent is generally available (25 Sep 2025)",
+      "url": "https://github.blog/changelog/2025-09-25-copilot-coding-agent-is-now-generally-available/"
+    },
+    {
+      "title": "GitHub blog: Welcome home, agents (Agent HQ, 28 Oct 2025)",
+      "url": "https://github.blog/news-insights/company-news/welcome-home-agents/"
+    },
+    {
+      "title": "GitHub changelog: PR throughput and time to merge metrics (19 Feb 2026)",
+      "url": "https://github.blog/changelog/2026-02-19-pull-request-throughput-and-time-to-merge-available-in-copilot-usage-metrics-api/"
+    }
+  ]
 }

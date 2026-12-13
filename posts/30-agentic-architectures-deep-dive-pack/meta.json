@@ -4,7 +4,36 @@
   "slug": "30-agentic-architectures-deep-dive-pack",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "langgraph"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "langgraph"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/wingman-30-architectures-01-hero.jpg",
-  "excerpt": "We read the engineering writing behind 30 production AI agents, from Claude Code and Codex to Fin, Uber QueryGPT and AlphaEvolve, and drew every architecture. What they have in common, and a free 30-PDF pack with diagrams, starter code and 657 interview questions."
+  "excerpt": "We read the engineering writing behind 30 production AI agents, from Claude Code and Codex to Fin, Uber QueryGPT and AlphaEvolve, and drew every architecture. What they have in common, and a free 30-PDF pack with diagrams, starter code and 657 interview questions.",
+  "links": [
+    {
+      "title": "30 Agentic Architectures: The Deep-Dive Pack (free)",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "All 30 deep-dives, with architecture diagrams and build kits."
+    },
+    {
+      "title": "Anthropic: How we built our multi-agent research system",
+      "url": "https://www.anthropic.com/engineering/built-multi-agent-research-system"
+    },
+    {
+      "title": "OpenAI: Unrolling the Codex agent loop",
+      "url": "https://openai.com/index/unrolling-the-codex-agent-loop"
+    },
+    {
+      "title": "Shopify Engineering: Building production-ready agentic systems",
+      "url": "https://shopify.engineering/building-production-ready-agentic-systems"
+    },
+    {
+      "title": "Google DeepMind: AlphaEvolve",
+      "url": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    }
+  ]
 }

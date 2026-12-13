@@ -4,7 +4,35 @@
   "slug": "how-klarna-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/17-cover.jpg",
-  "excerpt": "Klarna's OpenAI-powered assistant handled two-thirds of its service chats in its first month, then the CEO said cost had weighed too much. What Klarna published, what we infer about the architecture, and what to measure in your own build."
+  "excerpt": "Klarna's OpenAI-powered assistant handled two-thirds of its service chats in its first month, then the CEO said cost had weighed too much. What Klarna published, what we infer about the architecture, and what to measure in your own build.",
+  "links": [
+    {
+      "title": "Free Klarna AI Assistant deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Klarna press release: AI assistant handles two-thirds of customer service chats in its first month (27 February 2024)",
+      "url": "https://www.klarna.com/international/press/klarna-ai-assistant-handles-two-thirds-of-customer-service-chats-in-its-first-month/"
+    },
+    {
+      "title": "OpenAI customer story: Klarna",
+      "url": "https://openai.com/index/klarna"
+    },
+    {
+      "title": "Klarna Group prospectus, SEC (September 2025)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0002003292/000200329225000052/klarnagroupplc424b4.htm"
+    },
+    {
+      "title": "OpenAI Agents SDK: Guardrails",
+      "url": "https://openai.github.io/openai-agents-python/guardrails/"
+    }
+  ]
 }

@@ -4,7 +4,35 @@
   "slug": "how-sierra-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/14-cover.jpg",
-  "excerpt": "Sierra's Agent OS runs one primary customer-service agent ringed by small supervisor agents that screen input, audit every reply and turn defects into tests. Here is how the supervisor pattern works, based on Sierra's own engineering posts."
+  "excerpt": "Sierra's Agent OS runs one primary customer-service agent ringed by small supervisor agents that screen input, audit every reply and turn defects into tests. Here is how the supervisor pattern works, based on Sierra's own engineering posts.",
+  "links": [
+    {
+      "title": "Free Sierra deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Sierra: Enterprise-grade agents (2 Oct 2025)",
+      "url": "https://sierra.ai/blog/enterprise-grade-agents"
+    },
+    {
+      "title": "Sierra: Constellation of models (3 Dec 2025)",
+      "url": "https://sierra.ai/blog/constellation-of-models"
+    },
+    {
+      "title": "Sierra: Agent development life cycle (3 Jun 2024)",
+      "url": "https://sierra.ai/blog/agent-development-life-cycle"
+    },
+    {
+      "title": "Sierra: Agent OS 2.0 (5 Nov 2025)",
+      "url": "https://sierra.ai/blog/agent-os-2-0"
+    }
+  ]
 }

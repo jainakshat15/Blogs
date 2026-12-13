@@ -4,7 +4,32 @@
   "slug": "ai-software-global-technology-roundup-june-3-2026",
   "date": "2026-06-03",
   "category": "Technology",
-  "tags": ["technology", "ai", "software-engineering", "cloud", "startups", "daily-roundup"],
+  "tags": [
+    "technology",
+    "ai",
+    "software-engineering",
+    "cloud",
+    "startups",
+    "daily-roundup"
+  ],
   "coverImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80",
-  "excerpt": "A detailed look at the biggest AI, software, cloud, startup, and developer stories shaping the technology landscape."
+  "excerpt": "A detailed look at the biggest AI, software, cloud, startup, and developer stories shaping the technology landscape.",
+  "links": [
+    {
+      "title": "OpenAI",
+      "url": "https://openai.com"
+    },
+    {
+      "title": "GitHub",
+      "url": "https://github.com"
+    },
+    {
+      "title": "Google Cloud",
+      "url": "https://cloud.google.com"
+    },
+    {
+      "title": "Amazon Web Services",
+      "url": "https://aws.amazon.com"
+    }
+  ]
 }

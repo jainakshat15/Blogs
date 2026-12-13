@@ -4,7 +4,35 @@
   "slug": "how-shopify-sidekick-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/21-cover.jpg",
-  "excerpt": "Inside Shopify Sidekick: one agent loop with about 20 tools, instructions that arrive inside tool results, and LLM judges calibrated against human experts. Diagrams, a step-by-step trace, starter code and interview questions."
+  "excerpt": "Inside Shopify Sidekick: one agent loop with about 20 tools, instructions that arrive inside tool results, and LLM judges calibrated against human experts. Diagrams, a step-by-step trace, starter code and interview questions.",
+  "links": [
+    {
+      "title": "Free Shopify Sidekick deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Shopify Engineering: Building production-ready agentic systems (August 2025)",
+      "url": "https://shopify.engineering/building-production-ready-agentic-systems"
+    },
+    {
+      "title": "Shopify: Editions Summer '23 (July 2023)",
+      "url": "https://www.shopify.com/news/summer-23-edition-100-updates-that-reimagine-commerce-for-the-future"
+    },
+    {
+      "title": "Shopify: Editions Summer '25 (May 2025)",
+      "url": "https://www.shopify.com/news/summer-25-edition-merchant"
+    },
+    {
+      "title": "Shopify: Winter '26 Edition (December 2025)",
+      "url": "https://www.shopify.com/news/winter-26-edition-renaissance"
+    }
+  ]
 }

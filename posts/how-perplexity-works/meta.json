@@ -4,7 +4,37 @@
   "slug": "how-perplexity-works",
   "date": "2026-12-12",
   "category": "Technology",
-  "tags": ["ai", "technology", "software-engineering", "agentic-ai", "rag", "langgraph"],
+  "tags": [
+    "ai",
+    "technology",
+    "software-engineering",
+    "agentic-ai",
+    "rag",
+    "langgraph"
+  ],
   "coverImage": "https://dailynews.yourwingmanai.com/shop/30-agentic-architectures/posts/11-cover.jpg",
-  "excerpt": "Perplexity searches its own web index, ranks small spans through a multi-stage cascade and writes answers with numbered citations. Deep Research adds a loop on top. Here is how the stack fits together, based on Perplexity's own engineering posts."
+  "excerpt": "Perplexity searches its own web index, ranks small spans through a multi-stage cascade and writes answers with numbered citations. Deep Research adds a loop on top. Here is how the stack fits together, based on Perplexity's own engineering posts.",
+  "links": [
+    {
+      "title": "Free Perplexity deep-dive",
+      "url": "https://shop.yourwingmanai.com/products/30-agentic-architectures-deep-dive-pack",
+      "description": "Part of the free 30 Agentic Architectures pack."
+    },
+    {
+      "title": "Perplexity: Architecting and evaluating an AI-first Search API (25 Sep 2025)",
+      "url": "https://www.perplexity.ai/hub/blog/architecting-and-evaluating-an-ai-first-search-api"
+    },
+    {
+      "title": "Perplexity: Introducing Perplexity Deep Research (14 Feb 2025)",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-deep-research"
+    },
+    {
+      "title": "Perplexity: Evaluating deep research performance in the wild with the DRACO benchmark (4 Feb 2026)",
+      "url": "https://www.perplexity.ai/hub/blog/evaluating-deep-research-performance-in-the-wild-with-the-draco-benchmark"
+    },
+    {
+      "title": "DRACO paper on arXiv (2602.11685)",
+      "url": "https://arxiv.org/abs/2602.11685"
+    }
+  ]
 }
